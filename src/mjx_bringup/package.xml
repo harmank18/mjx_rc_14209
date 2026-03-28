@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package format="3">
+  <n>mjx_bringup</n>
+  <version>0.0.1</version>
+  <description>Launch, config and odometry for MJX RC 14209</description>
+  <maintainer email="harman@example.com">Harman Kishnadwala</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>geometry_msgs</depend>
+  <depend>tf2_ros</depend>
+  <depend>robot_state_publisher</depend>
+  <depend>slam_toolbox</depend>
+  <depend>nav2_bringup</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

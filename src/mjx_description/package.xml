@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <n>mjx_description</n>
+  <version>0.0.1</version>
+  <description>URDF for MJX RC 14209</description>
+  <maintainer email="harman@example.com">Harman Kishnadwala</maintainer>
+  <license>MIT</license>
+  <depend>robot_state_publisher</depend>
+  <depend>urdf</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

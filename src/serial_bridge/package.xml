@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <n>serial_bridge</n>
+  <version>0.0.1</version>
+  <description>Serial bridge to Arduino for MJX RC 14209</description>
+  <maintainer email="harman@example.com">Harman Kishnadwala</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>
